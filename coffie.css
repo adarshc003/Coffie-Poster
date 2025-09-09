@@ -1,0 +1,321 @@
+/* body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(pink);
+    flex-wrap: wrap;
+}
+
+.main {
+    width: 1200px;
+    height: 600px;
+    background-color: #3E151D;
+    border: 1px solid;
+    border-radius: 20px;
+    color: white;
+    padding-right: 40px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    font-family: sans-serif;
+    margin-left: 40px;
+    font-size: x-large;
+}
+
+#logo {
+    width: 300px;
+    height: auto;
+}
+
+.navbar {
+
+    display: flex;
+    margin-left: 200px;
+
+}
+
+.navlinks {
+    width: 600px;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    cursor: pointer;
+
+    a {
+        color: white;
+        text-decoration: none;
+        font-size: medium;
+    }
+}
+
+.main2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    margin-left: 40px;
+}
+
+img {
+    margin-top: 10px;
+    margin-right: 50px;
+}
+
+.button {
+
+    display: flex;
+
+}
+
+.buttonall {
+
+    display: flex;
+
+}
+
+#button1 {
+    width: 120px;
+    height: 40px;
+    background-color: rgb(228, 151, 8);
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#button2 {
+    width: 120px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0);
+    color: white;
+    border-radius: 20px;
+    border-color: white;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+p {
+    font-family: sans-serif;
+    margin-bottom: 30px;
+    line-height: 25px;
+}
+
+h1 {
+    font-family: "Playwrite PT", cursive;
+    color: rgb(228, 151, 8);
+    margin-bottom: 1px;
+}
+
+h2 {
+    font-family: sans-serif;
+    margin-bottom: 10px;
+    line-height: 35px;
+} */
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, pink, white); /* fixed gradient */
+    flex-wrap: wrap;
+}
+
+.main {
+    width: 1200px;
+    height: 600px;
+    background-color: #3E151D;
+    border: 1px solid;
+    border-radius: 20px;
+    color: white;
+    padding-right: 40px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    font-family: sans-serif;
+    margin-left: 40px;
+    font-size: x-large;
+    flex-wrap: wrap;
+}
+
+#logo {
+    width: 300px;
+    height: auto;
+}
+
+.navbar {
+    display: flex;
+    margin-left: 200px;
+}
+
+.navlinks {
+    width: 600px;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    cursor: pointer;
+}
+
+.navlinks a {
+    color: white;
+    text-decoration: none;
+    font-size: medium;
+}
+
+.main2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    margin-left: 40px;
+}
+
+img {
+    margin-top: 10px;
+    margin-right: 50px;
+    max-width: 100%;
+    height: auto;
+}
+
+.button {
+    display: flex;
+}
+
+.buttonall {
+    display: flex;
+}
+
+#button1 {
+    width: 120px;
+    height: 40px;
+    background-color: rgb(228, 151, 8);
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#button2 {
+    width: 120px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0);
+    color: white;
+    border-radius: 20px;
+    border-color: white;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+p {
+    font-family: sans-serif;
+    margin-bottom: 30px;
+    line-height: 25px;
+}
+
+h1 {
+    font-family: "Playwrite PT", cursive;
+    color: rgb(228, 151, 8);
+    margin-bottom: 1px;
+}
+
+h2 {
+    font-family: sans-serif;
+    margin-bottom: 10px;
+    line-height: 35px;
+}
+
+/* ================== RESPONSIVE STYLES ================== */
+@media (max-width: 1220px) {
+    .main {
+        width: 95%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .navbar {
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .navlinks {
+        width: auto;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 900px) {
+    /* Center heading "Coffee" */
+    .header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin-left: 0;
+    }
+
+    /* Stack content vertically */
+    .main2 {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* Center buttons under text */
+    .buttonall {
+        justify-content: center;
+        margin-top: 15px;
+    }
+
+    .text {
+        margin-left: 0;
+    }
+
+    img {
+        margin: 20px 0;
+    }
+}
+
+@media (max-width: 500px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    h2 {
+        font-size: 1rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+
+    #button1, #button2 {
+        width: 100px;
+        height: 35px;
+        font-size: 0.8rem;
+    }
+
+    .navlinks {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
